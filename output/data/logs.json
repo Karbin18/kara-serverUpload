@@ -1,0 +1,10 @@
+[
+    {
+        "file": "Esign.ipa",
+        "status": "success",
+        "bundle_id": "p3.xyz.yyyue.esign",
+        "link": "itms-services://?action=download-manifest&url=https://zsign-bot.netlify.app/plist/Esign.plist",
+        "error": "",
+        "timestamp": "2026-05-05T13:03:26.218837"
+    }
+]
